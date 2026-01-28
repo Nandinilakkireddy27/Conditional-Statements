@@ -1,0 +1,27 @@
+package problems;
+
+public class AsciiValues {
+
+	public static void main(String[] args) {
+		char grade = 'f' ;
+		switch(grade) {
+		case 97:
+			System.out.println("The marks in between 76 to 100");
+			break;
+		case 98 :
+			System.out.println("The marks in between 51 to 75");
+			break;
+		case 99:
+			System.out.println("The marks in between 36 to 50");
+			break;
+		case 102:
+			System.out.println("The marks in between 0 to 35");
+			break;
+		default:
+			System.out.println("Invalid grade");
+			}
+
+
+	}
+
+}
